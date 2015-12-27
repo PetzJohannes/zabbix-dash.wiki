@@ -1,1 +1,0 @@
-This is an overview of all page and its features.
