@@ -1,0 +1,16 @@
+- Hosts overview
+- Item overview
+- Display discovered networks
+- Filter discovered networks (search not registered Zabbix hosts)
+- Create new host / add interface to host from discovery view
+- User menu to display my data
+- Resolve macros in the trigger event overview
+- Autorefresh on dashboard
+- Show last events in acknowledge modal
+- Show count of acknowledge messages in acknowledge modal
+- Show last acknowledge messages in acknowledge modal
+- Display discovery rules and filter by known and unknown hosts
+- New view for item data with graphs and history
+- Date picker in menu to select a time from and till
+- New view for events
+- Last 20 triggers as dashboard overview
