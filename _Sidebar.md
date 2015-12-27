@@ -1,5 +1,5 @@
 ## Functions
-* Login 
+* Login
 * Trigger
 * Hosts
 * Dashboard
