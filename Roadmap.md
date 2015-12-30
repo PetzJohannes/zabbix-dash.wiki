@@ -8,7 +8,6 @@
 - New view for item data with graphs and history
 - Date picker in menu to select a time from and till
 - New view for events
-- Don't view dependent triggers
 
 # Other features
 Every view has an own roadmap. Visit the view wiki page to read them.
