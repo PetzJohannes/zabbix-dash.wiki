@@ -12,3 +12,5 @@ Displays the latest active Triggers. You are able to acknowledge the last proble
 # Roadmap
 - Resolve macros in the trigger event overview
 - Show last events in acknowledge modal
+- Don't view dependent triggers
+- Don't view recent active triggers
