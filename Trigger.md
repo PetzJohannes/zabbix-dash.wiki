@@ -8,3 +8,7 @@ Displays the latest active Triggers. You are able to acknowledge the last proble
 - Display acknowlegde state
 - Acknowlegde last event
 - Count the events for one trigger and display it in acknowledge menu
+
+# Roadmap
+- Resolve macros in the trigger event overview
+- Show last events in acknowledge modal

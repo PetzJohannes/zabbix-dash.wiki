@@ -7,5 +7,7 @@ The green state flag shows the default interface (API flag "main").
 Display Hostname, status, sum of applications, items, triggers, discovery, web-scenarios and Interface status.
 
 # Information
-- There is no function to show errors on interfaces.
 - Read only, there are no other functions yet.
+
+# Roadmap
+- Feature to show errors for default host interfaces
